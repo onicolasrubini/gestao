@@ -1,1 +1,1 @@
-# gestao
+Sistema em Python para processamento de dados de suicídios no Brasil, realizando leitura de arquivos CSV, tratamento de dados, modelagem dimensional em SQLite e criação de views analíticas para consultas estatísticas.
